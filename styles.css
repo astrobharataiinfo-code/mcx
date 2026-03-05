@@ -1,0 +1,339 @@
+/* ===============================
+   MOBILE NAVBAR FIX (CRITICAL)
+   =============================== */
+@media (max-width: 991.98px) {
+
+  .navbar-custom .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* Logo LEFT */
+  .navbar-custom .navbar-brand {
+    order: 1;
+    margin-right: auto;
+  }
+
+  /* Hamburger RIGHT */
+  .navbar-custom .navbar-toggler {
+    order: 2;
+    margin-left: auto;
+  }
+
+  /* Collapsed menu */
+  .navbar-custom .navbar-collapse {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-custom .navbar-nav {
+    margin: 12px auto 0;
+    align-items: center;
+  }
+
+  .navbar-custom .btn {
+    width: 90%;
+    margin: 6px auto;
+    display: block;
+  }
+}
+
+/* ===============================
+   HERO SECTION CENTER (MOBILE)
+   =============================== */
+@media (max-width: 768px) {
+
+  #second {
+    text-align: center;
+  }
+
+  #second h2,
+  #second h4,
+  #second p {
+    text-align: center;
+  }
+
+  #second .d-grid,
+  #second .d-md-flex {
+    justify-content: center !important;
+  }
+
+  #second img.pic {
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+/* ===============================
+   THIRD STATS SECTION
+   =============================== */
+#third {
+  padding: 60px 20px;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+  font-size: 28px;
+  margin: 6px 0;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #777;
+}
+
+.stat-card p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.positive { color: #16a34a; }
+.negative { color: #dc2626; }
+
+.stat-card svg {
+  width: 100%;
+  height: 40px;
+}
+
+.stat-card polyline {
+  fill: none;
+  stroke-width: 2;
+  stroke: currentColor;
+}
+
+@media (max-width: 900px) {
+  .stats-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .stats-container { grid-template-columns: 1fr; }
+}
+
+/* ===============================
+   GENERAL RESPONSIVE FIXES
+   =============================== */
+@media (max-width: 991.98px) {
+
+  .navbar-custom { height: auto; }
+
+  .pic, .pic1, .pic2, .pic3 {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100vw;
+    margin: 0 auto 16px auto;
+    display: block;
+  }
+
+  .about-circle {
+    width: 180px;
+    height: 180px;
+    margin-bottom: 24px;
+  }
+
+  .about-feature,
+  .choose-card {
+    padding: 1rem;
+    margin-bottom: 16px;
+  }
+
+  .carousel.slide {
+    max-width: 100vw !important;
+    padding: 0;
+  }
+
+  .carousel-inner img {
+    width: 100vw !important;
+    height: auto !important;
+  }
+
+  .contact-form {
+    padding: 1rem !important;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 575.98px) {
+
+  h1, .display-5, .display-6 {
+    font-size: 1.5rem !important;
+  }
+
+  h2 {
+    font-size: 1.2rem !important;
+  }
+
+  /* ===== LOGO SIZE FIX (ONLY CHANGE MADE) ===== */
+  .navbar-brand img {
+    height: 36px;
+    max-height: 40px;
+    width: auto;
+  }
+
+  .about-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* ===============================
+   CONTACT FORM
+   =============================== */
+.contact-form {
+  background: #161d2f;
+  border: 1px solid #FFD600;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.contact-input {
+  background: #0e1422;
+  color: #fff;
+  border: 1px solid #FFD600;
+}
+
+.contact-input:focus {
+  background: #161d2f;
+  color: #fff;
+  border: 1.5px solid #FFD600;
+  box-shadow: none;
+}
+
+/* ===============================
+   WHY CHOOSE US
+   =============================== */
+.choose-card {
+  background: #232946;
+  border-radius: 2rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  color: #fff;
+  border: 1px solid #393e46;
+  transition: transform 0.2s;
+}
+
+.choose-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+
+.choose-icon {
+  width: 60px;
+  height: 60px;
+  background: #FFD600;
+  color: #232946;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto;
+}
+
+/* ===============================
+   ABOUT SECTION
+   =============================== */
+.about-circle {
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, #FFD600 0%, #232946 100%);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-icon {
+  font-size: 3rem;
+  color: #FFD600;
+}
+
+.about-feature {
+  background: #232946;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  border: 1px solid #393e46;
+}
+
+.about-feature-icon {
+  width: 48px;
+  height: 48px;
+  background: #FFD600;
+  color: #232946;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* ===============================
+   FONT SAFE
+   =============================== */
+body,
+h1, h2, h3, h4, h5, h6,
+p, a, label,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6,
+.navbar-brand, .nav-link {
+  font-family: 'Roboto Slab', serif !important;
+}
+
+.fa, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+}
+
+/* ===============================
+   EXISTING CUSTOM STYLES
+   =============================== */
+.navbar-custom { height: 100px; }
+.imagesslide { border-radius: 1rem; }
+.oval { border-radius: 10%; }
+.green { color: rgb(4, 135, 4); }
+.red { color: red; }
+
+.pic {
+  height: 500px;
+  width: 700px;
+  border-radius: 10%;
+}
+
+.pic1 {
+  height: 300px;
+  width: 700px;
+  border-radius: 5%;
+}
+
+.pic2 {
+  height: 500px;
+  width: 250px;
+  border-radius: 5%;
+}
+
+.pic3 {
+  border-radius: 5%;
+}
+
+.fonta { font-size: 48px; }
+.container3 { background-color: #f8f9fa; }
